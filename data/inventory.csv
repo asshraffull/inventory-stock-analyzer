@@ -1,0 +1,121 @@
+sku,product,category,warehouse,stock_units,reorder_level,unit_cost_eur,units_sold_90d,days_since_last_sale
+SKU-0001,Personal Item 1,Personal Care,Marsa,146,9,2.79,20,9
+SKU-0002,Electronics Item 2,Electronics,Birkirkara,1,13,11.95,4,15
+SKU-0003,Electronics Item 3,Electronics,Marsa,203,19,32.07,0,131
+SKU-0004,Groceries Item 4,Groceries,Marsa,115,20,5.49,67,6
+SKU-0005,Groceries Item 5,Groceries,Marsa,144,21,7.15,42,22
+SKU-0006,Clothing Item 6,Clothing,Qormi,1,15,29.26,22,0
+SKU-0007,Clothing Item 7,Clothing,Marsa,2,14,14.95,0,168
+SKU-0008,Groceries Item 8,Groceries,Marsa,36,20,4.2,36,16
+SKU-0009,Groceries Item 9,Groceries,Birkirkara,38,11,4.31,28,0
+SKU-0010,Electronics Item 10,Electronics,Marsa,0,20,26.69,3,27
+SKU-0011,Home Item 11,Home & Kitchen,Birkirkara,156,18,5.2,196,7
+SKU-0012,Personal Item 12,Personal Care,Birkirkara,7,18,4.96,67,16
+SKU-0013,Clothing Item 13,Clothing,Birkirkara,36,9,20.36,36,23
+SKU-0014,Personal Item 14,Personal Care,Marsa,36,8,5.96,10,22
+SKU-0015,Groceries Item 15,Groceries,Birkirkara,47,9,3.73,27,11
+SKU-0016,Clothing Item 16,Clothing,Birkirkara,49,16,8.15,33,39
+SKU-0017,Personal Item 17,Personal Care,Birkirkara,11,9,7.37,207,40
+SKU-0018,Electronics Item 18,Electronics,Qormi,30,8,41.29,75,41
+SKU-0019,Personal Item 19,Personal Care,Qormi,16,17,6.94,42,15
+SKU-0020,Home Item 20,Home & Kitchen,Marsa,22,13,10.11,61,38
+SKU-0021,Personal Item 21,Personal Care,Qormi,5,21,5.91,17,29
+SKU-0022,Home Item 22,Home & Kitchen,Qormi,0,18,15.06,51,45
+SKU-0023,Home Item 23,Home & Kitchen,Marsa,43,25,14.17,0,178
+SKU-0024,Electronics Item 24,Electronics,Qormi,8,13,22.0,16,2
+SKU-0025,Personal Item 25,Personal Care,Marsa,8,24,7.79,18,20
+SKU-0026,Clothing Item 26,Clothing,Qormi,48,21,5.74,1,18
+SKU-0027,Home Item 27,Home & Kitchen,Birkirkara,43,11,21.8,0,146
+SKU-0028,Personal Item 28,Personal Care,Marsa,19,19,5.21,29,38
+SKU-0029,Electronics Item 29,Electronics,Marsa,51,25,19.07,107,31
+SKU-0030,Electronics Item 30,Electronics,Birkirkara,20,25,39.28,79,41
+SKU-0031,Home Item 31,Home & Kitchen,Qormi,7,8,4.87,8,39
+SKU-0032,Personal Item 32,Personal Care,Marsa,10,13,5.4,35,5
+SKU-0033,Groceries Item 33,Groceries,Birkirkara,191,13,5.89,70,15
+SKU-0034,Electronics Item 34,Electronics,Qormi,29,8,31.66,34,15
+SKU-0035,Clothing Item 35,Clothing,Marsa,38,18,29.74,131,15
+SKU-0036,Home Item 36,Home & Kitchen,Marsa,165,23,4.33,4,26
+SKU-0037,Personal Item 37,Personal Care,Marsa,184,9,4.99,27,2
+SKU-0038,Electronics Item 38,Electronics,Qormi,8,16,39.39,47,7
+SKU-0039,Groceries Item 39,Groceries,Birkirkara,123,14,4.42,22,44
+SKU-0040,Electronics Item 40,Electronics,Qormi,57,22,31.53,32,16
+SKU-0041,Groceries Item 41,Groceries,Marsa,18,15,1.48,45,45
+SKU-0042,Electronics Item 42,Electronics,Qormi,39,12,31.77,65,9
+SKU-0043,Electronics Item 43,Electronics,Qormi,10,12,19.83,16,32
+SKU-0044,Personal Item 44,Personal Care,Marsa,104,12,4.86,38,33
+SKU-0045,Electronics Item 45,Electronics,Marsa,3,20,39.34,0,107
+SKU-0046,Groceries Item 46,Groceries,Qormi,216,11,2.81,24,29
+SKU-0047,Personal Item 47,Personal Care,Qormi,56,9,7.39,5,21
+SKU-0048,Groceries Item 48,Groceries,Qormi,60,24,5.52,16,11
+SKU-0049,Personal Item 49,Personal Care,Qormi,4,16,7.07,5,12
+SKU-0050,Home Item 50,Home & Kitchen,Marsa,0,15,4.21,78,30
+SKU-0051,Groceries Item 51,Groceries,Qormi,1,11,8.08,35,6
+SKU-0052,Clothing Item 52,Clothing,Birkirkara,45,11,19.96,32,41
+SKU-0053,Clothing Item 53,Clothing,Marsa,125,16,20.87,10,32
+SKU-0054,Clothing Item 54,Clothing,Marsa,5,16,28.79,38,40
+SKU-0055,Groceries Item 55,Groceries,Marsa,40,24,7.1,9,4
+SKU-0056,Clothing Item 56,Clothing,Marsa,198,14,7.36,79,13
+SKU-0057,Clothing Item 57,Clothing,Birkirkara,137,14,13.0,9,10
+SKU-0058,Home Item 58,Home & Kitchen,Qormi,48,24,17.93,58,26
+SKU-0059,Groceries Item 59,Groceries,Marsa,8,18,8.48,97,20
+SKU-0060,Electronics Item 60,Electronics,Marsa,0,21,26.28,90,29
+SKU-0061,Groceries Item 61,Groceries,Marsa,51,19,6.69,0,200
+SKU-0062,Electronics Item 62,Electronics,Birkirkara,60,22,26.16,6,15
+SKU-0063,Electronics Item 63,Electronics,Marsa,11,23,23.27,238,37
+SKU-0064,Groceries Item 64,Groceries,Qormi,26,17,1.64,0,125
+SKU-0065,Groceries Item 65,Groceries,Qormi,18,14,8.82,31,20
+SKU-0066,Clothing Item 66,Clothing,Marsa,5,10,21.52,66,20
+SKU-0067,Personal Item 67,Personal Care,Marsa,20,22,4.4,12,45
+SKU-0068,Groceries Item 68,Groceries,Qormi,17,21,7.03,36,3
+SKU-0069,Groceries Item 69,Groceries,Qormi,10,9,8.92,113,20
+SKU-0070,Clothing Item 70,Clothing,Birkirkara,56,25,19.37,41,32
+SKU-0071,Clothing Item 71,Clothing,Qormi,79,21,16.71,34,9
+SKU-0072,Electronics Item 72,Electronics,Birkirkara,196,21,12.54,28,18
+SKU-0073,Clothing Item 73,Clothing,Qormi,23,16,14.75,48,20
+SKU-0074,Electronics Item 74,Electronics,Qormi,6,12,29.95,11,1
+SKU-0075,Clothing Item 75,Clothing,Birkirkara,150,18,26.12,145,42
+SKU-0076,Groceries Item 76,Groceries,Birkirkara,116,8,2.47,126,28
+SKU-0077,Home Item 77,Home & Kitchen,Qormi,56,22,10.13,12,24
+SKU-0078,Home Item 78,Home & Kitchen,Qormi,41,11,4.76,12,31
+SKU-0079,Clothing Item 79,Clothing,Qormi,6,10,23.74,24,16
+SKU-0080,Groceries Item 80,Groceries,Marsa,33,11,4.76,160,4
+SKU-0081,Personal Item 81,Personal Care,Qormi,53,20,5.74,0,161
+SKU-0082,Clothing Item 82,Clothing,Birkirkara,24,12,13.08,8,30
+SKU-0083,Groceries Item 83,Groceries,Birkirkara,32,13,7.46,10,33
+SKU-0084,Home Item 84,Home & Kitchen,Marsa,89,8,18.4,20,40
+SKU-0085,Personal Item 85,Personal Care,Marsa,10,23,3.22,0,127
+SKU-0086,Groceries Item 86,Groceries,Birkirkara,0,15,4.14,0,107
+SKU-0087,Personal Item 87,Personal Care,Birkirkara,7,8,4.52,34,16
+SKU-0088,Electronics Item 88,Electronics,Birkirkara,39,14,25.44,39,9
+SKU-0089,Clothing Item 89,Clothing,Marsa,7,15,23.58,72,19
+SKU-0090,Home Item 90,Home & Kitchen,Qormi,57,19,11.78,47,2
+SKU-0091,Personal Item 91,Personal Care,Birkirkara,111,8,4.0,1,15
+SKU-0092,Electronics Item 92,Electronics,Marsa,8,20,6.42,13,39
+SKU-0093,Clothing Item 93,Clothing,Marsa,192,18,7.95,11,21
+SKU-0094,Home Item 94,Home & Kitchen,Marsa,148,16,11.67,0,184
+SKU-0095,Clothing Item 95,Clothing,Marsa,119,11,29.12,68,8
+SKU-0096,Electronics Item 96,Electronics,Birkirkara,41,24,21.7,100,14
+SKU-0097,Groceries Item 97,Groceries,Birkirkara,45,25,7.01,14,33
+SKU-0098,Electronics Item 98,Electronics,Birkirkara,3,12,9.6,170,27
+SKU-0099,Groceries Item 99,Groceries,Qormi,160,21,8.68,34,8
+SKU-0100,Personal Item 100,Personal Care,Birkirkara,54,14,1.5,52,4
+SKU-0101,Home Item 101,Home & Kitchen,Birkirkara,19,13,5.67,27,12
+SKU-0102,Home Item 102,Home & Kitchen,Marsa,5,12,4.34,8,17
+SKU-0103,Groceries Item 103,Groceries,Qormi,87,23,2.11,31,7
+SKU-0104,Home Item 104,Home & Kitchen,Qormi,148,9,11.63,121,7
+SKU-0105,Electronics Item 105,Electronics,Birkirkara,8,11,27.06,0,183
+SKU-0106,Personal Item 106,Personal Care,Qormi,35,16,5.82,72,16
+SKU-0107,Clothing Item 107,Clothing,Marsa,0,23,15.49,37,37
+SKU-0108,Clothing Item 108,Clothing,Marsa,216,20,7.6,112,42
+SKU-0109,Groceries Item 109,Groceries,Marsa,2,15,2.04,61,38
+SKU-0110,Home Item 110,Home & Kitchen,Qormi,173,24,16.65,0,193
+SKU-0111,Home Item 111,Home & Kitchen,Birkirkara,1,18,11.2,0,196
+SKU-0112,Home Item 112,Home & Kitchen,Marsa,31,15,19.14,84,20
+SKU-0113,Home Item 113,Home & Kitchen,Birkirkara,203,25,15.06,74,22
+SKU-0114,Home Item 114,Home & Kitchen,Qormi,31,15,19.28,20,5
+SKU-0115,Electronics Item 115,Electronics,Birkirkara,3,23,28.38,90,23
+SKU-0116,Personal Item 116,Personal Care,Qormi,21,24,3.6,45,35
+SKU-0117,Groceries Item 117,Groceries,Qormi,2,20,6.02,8,21
+SKU-0118,Electronics Item 118,Electronics,Birkirkara,15,10,10.79,14,2
+SKU-0119,Clothing Item 119,Clothing,Birkirkara,5,15,21.69,14,41
+SKU-0120,Groceries Item 120,Groceries,Marsa,184,21,3.51,353,12
