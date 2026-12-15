@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inventory Stock Analyzer — Ash</title>
+<meta name="description" content="Stock health at a glance: what is running low, what is dead stock, and how fast inventory turns over. Synthetic warehouse data." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <p class="eyebrow">Data Analyst Portfolio · Inventory</p>
+  <h1>Inventory Stock Analyzer</h1>
+  <p class="sub">Stock health at a glance: what is running low, what is dead stock, and how fast inventory turns over. Synthetic warehouse data.</p>
+  <span class="badge">Synthetic sample data</span>
+</header>
+<main>
+  <div class="kpis"><div class="kpi"><div class="label">SKUs tracked</div><div class="value">120</div><div class="note">6,638 units on hand</div></div>
+<div class="kpi"><div class="label">Stock value</div><div class="value">€76,114.92</div><div class="note">at unit cost</div></div>
+<div class="kpi"><div class="label">Low-stock alerts</div><div class="value">44</div><div class="note">at/below reorder level</div></div>
+<div class="kpi"><div class="label">Dead stock</div><div class="value">14 SKUs</div><div class="note">€13,760.38 tied up</div></div></div>
+  <div class="grid"><section class="panel"><h2>Stock value by category (€)</h2><canvas id="val"></canvas></section>
+<section class="panel"><h2>Low-stock SKUs by category</h2><canvas id="low"></canvas></section>
+<section class="panel"><h2>Most urgent restocks</h2><table><thead><tr><th class="">SKU</th><th class="">Category</th><th class="num">Stock</th><th class="num">Reorder at</th></tr></thead><tbody><tr><td class="">SKU-0107</td><td class="">Clothing</td><td class="num">0</td><td class="num">23</td></tr><tr><td class="">SKU-0060</td><td class="">Electronics</td><td class="num">0</td><td class="num">21</td></tr><tr><td class="">SKU-0010</td><td class="">Electronics</td><td class="num">0</td><td class="num">20</td></tr><tr><td class="">SKU-0115</td><td class="">Electronics</td><td class="num">3</td><td class="num">23</td></tr><tr><td class="">SKU-0022</td><td class="">Home & Kitchen</td><td class="num">0</td><td class="num">18</td></tr><tr><td class="">SKU-0117</td><td class="">Groceries</td><td class="num">2</td><td class="num">20</td></tr><tr><td class="">SKU-0045</td><td class="">Electronics</td><td class="num">3</td><td class="num">20</td></tr></tbody></table></section>
+    <section class="panel"><h2>Key insights</h2><ul class="insights"><li><strong>120 SKUs</strong> hold 6,638 units worth <strong>€76,114.92</strong> at cost.</li>
+<li><strong>44 SKUs (37%)</strong> are at or below reorder level and need restocking soon.</li>
+<li><strong>14 dead-stock SKUs</strong> (no sale in 90+ days) tie up €13,760.38 — candidates for clearance.</li>
+<li>90-day stock turnover is <strong>0.82×</strong> (5,460 units sold vs 6,638 on hand).</li>
+<li>Most stock value sits in <strong>Clothing</strong> (€23,619.10).</li></ul></section>
+  </div>
+</main>
+<footer>Built by MD Ashraful Islam Anik · Data is synthetic/sample data generated for portfolio purposes · Analysis: <code>analysis/analyze.py</code></footer>
+<script src="script.js"></script>
+</body>
+</html>
